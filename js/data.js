@@ -14,7 +14,7 @@ const WORKS = [
     cat: 'mobile',
     desc: 'To\'lovlar va transferlar uchun qulay banking ilovasi. Onboardingdan to card managementgacha to\'liq UX jarayoni o\'tkazildi.',
     tags: ['UX Research', 'UI Design', 'Figma'],
-    img: 'images/work1.jpg',
+    img: 'https://img3.pixhost.to/images/8078/831525415_work1.jpg',
     featured: true
   },
   {
@@ -23,7 +23,7 @@ const WORKS = [
     cat: 'mobile',
     desc: '3 bosishda buyurtma beriladigan yetkazish ilovasi. User flow va prototip Figma\'da ishlandi, keyin HTML\'ga aylantirildi.',
     tags: ['User Flow', 'Wireframe', 'UI Design'],
-    img: 'images/work2.jpg',
+    img: 'https://img3.pixhost.to/images/8078/831525423_work2.jpg',
     featured: false
   },
   {
@@ -32,7 +32,7 @@ const WORKS = [
     cat: 'web',
     desc: 'Biznes ko\'rsatkichlarini bitta ekranda ko\'rsatuvchi dashboard. Grid tizimi va vizual ierarxiyaga alohida e\'tibor qaratildi.',
     tags: ['Dashboard', 'Grid System', 'Charts'],
-    img: 'images/work3.jpg',
+    img: 'https://img3.pixhost.to/images/8078/831525435_work3.jpg',
     featured: true
   },
   {
@@ -41,7 +41,7 @@ const WORKS = [
     cat: 'web',
     desc: 'Moda do\'koni uchun responsiv internet-do\'kon dizayni. Mahsulot kartochkasi va checkout jarayoni qulaylashtirildi.',
     tags: ['E-commerce', 'Responsive', 'HTML/CSS'],
-    img: 'images/work4.jpg',
+    img: 'https://img3.pixhost.to/images/8078/831525440_work4.jpg',
     featured: true
   },
   {
@@ -50,7 +50,7 @@ const WORKS = [
     cat: 'brand',
     desc: 'Yangi startap uchun to\'liq brend uslubi: logotip, rang palitrasi, tipografiya va brend qo\'llanmasi.',
     tags: ['Logotype', 'Brand Book', 'Colors'],
-    img: 'images/work5.jpg',
+    img: 'https://img3.pixhost.to/images/8078/831525447_work5.jpg',
     featured: false
   },
   {
@@ -59,7 +59,7 @@ const WORKS = [
     cat: 'mobile',
     desc: 'Yo\'nalish tanlash va xarita asosida mehmonxona topish ilovasi. Empatiya xaritasi asosida persona yaratildi.',
     tags: ['Persona', 'Prototype', 'UI Kit'],
-    img: 'images/work6.jpg',
+    img: 'https://img3.pixhost.to/images/8078/831525456_work6.jpg',
     featured: false
   }
 ];

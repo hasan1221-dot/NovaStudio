@@ -17,11 +17,15 @@ novastudio/
 │   └── main.js       → Barcha interaktivlik (vanilla JS)
 ├── data/
 │   └── tips.json     → «Kunlik maslahat» uchun ma'lumot (fetch bilan o'qiladi)
-├── images/           → 8 ta rasm (hero, about, 6 ta ish)
 ├── favicon.svg       → Sayt belgisi
 ├── netlify.toml      → Netlify sozlamasi (build shart emas)
 └── README.md         → Shu fayl
 ```
+
+> **Rasmlar haqida**: 8 ta rasm (hero, about, 6 ta ish) tashqi image-CDN
+> (pixhost.to) da joylashgan va havolalar to'g'ridan-to'g'ri kodga yozilgan.
+> Shu sababli repoda `images/` papkasi yo'q — sayt baribir to'liq ishlaydi.
+> O'z rasmlaringizni ishlatish uchun quyidagi «Rasmlar» qatoriga qarang.
 
 ## Netlify'ga joylash — 2 usul
 
@@ -63,7 +67,7 @@ python -m http.server 8000
 | Ishlar ro'yxati | `js/data.js` ichidagi `WORKS` massivi |
 | Xizmatlar | `js/data.js` ichidagi `SERVICES` massivi |
 | Ko'nikmalar foizi | `about.html` (skills bo'limi, `--w` qiymati) |
-| Rasmlar | `images/` papkasi (o'zingizning rasm nomini koddagi nomiga almashtiring) |
+| Rasmlar | `index.html`, `about.html` va `js/data.js` ichidagi `img3.pixhost.to` havolalari (o'z rasmingiz URL'iga almashtirasiz) |
 
 **Yangi ish qo'shish**: `js/data.js` dagi `WORKS` massiviga yangi obyekt nusxa ko'chirib qo'shing — sayt avtomatik chizib oladi.
 
