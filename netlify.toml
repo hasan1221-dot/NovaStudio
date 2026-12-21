@@ -1,0 +1,9 @@
+# NovaStudio — statik sayt uchun Netlify sozlamalari
+# Bu sayt hech qanday build kerak emas: HTML, CSS, JS fayllar
+# to'g'ridan-to'g'ri xizmatga beriladi.
+
+[build]
+  publish = "."
+
+# Zamonaviy sahifalar uchun (kerak bo'lsa):
+# Netlify bu faylni avtomatik tanib oladi.
