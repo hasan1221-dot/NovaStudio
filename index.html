@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaStudio — UI/UX Design &amp; Front-end Development</title>
+  <meta name="description" content="NovaStudio — brend va shaxsiy loyihalar uchun UI/UX dizayn va front-end development xizmatlari.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Tarkibga o'tish</a>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">N</span>NovaStudio</a>
+
+      <nav class="nav" id="siteNav" aria-label="Asosiy navigatsiya">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Hire Me</a>
+      </nav>
+
+      <!-- Mobil hamburger tugma (JS bilan ochiladi) -->
+      <button class="burger" id="burger" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">✦ UI/UX &amp; Front-end Studio</span>
+          <h1>Clean design, solid code — <span>that's NovaStudio</span></h1>
+          <p class="lead">
+            Biz brend va shaxsiy loyihalar uchun chiroyli, tez va
+            foydalanuvchiga qulay saytlar yasaymiz. Dizayndan
+            tayyor koddacha — hammasi bitta joyda.
+          </p>
+          <div class="hero-actions">
+            <a href="portfolio.html" class="btn btn-primary">View Portfolio</a>
+            <a href="contact.html" class="btn btn-ghost">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-img-wrap">
+          <img src="images/hero.jpg" alt="NovaStudio dizayneri ish stolidagi kompyuterda sayt dizayni ustida ishlamoqda">
+          <div class="float-card fc-1">
+            <span class="icon">🎯</span>
+            <span><b>40+</b> <small>Loyiha yakunlandi</small></span>
+          </div>
+          <div class="float-card fc-2">
+            <span class="icon">⭐</span>
+            <span><b>4.9</b> <small>Mijozlar bahosi</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STATISTIKA ===== -->
+    <section class="stats">
+      <div class="container stats-row">
+        <div class="stat"><b>40+</b><span>Loyihalar</span></div>
+        <div class="stat"><b>25+</b><span>Mijozlar</span></div>
+        <div class="stat"><b>3+</b><span>Yillik tajriba</span></div>
+        <div class="stat"><b>4.9</b><span>O'rtacha baho</span></div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURED WORKS (data.js dan chiziladi) ===== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured Works</h2>
+          <p>So'nggi loyihalarimizdan saylangan ishlar. Barchasi to'liq ro'yxatni Portfolio sahifasida ko'rishingiz mumkin.</p>
+        </div>
+        <div class="works-grid" id="featuredGrid"></div>
+        <div style="text-align:center; margin-top:36px;">
+          <a href="portfolio.html" class="btn btn-ghost">Barcha ishlarni ko'rish</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES (data.js dan chiziladi) ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Services</h2>
+          <p>G'oyadan tayyor mahsulotgacha — har bir bosqichda sizga yordam beraman.</p>
+        </div>
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== KUNLIK MASLAHAT (fetch + async/await bilan yuklanadi) ===== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Daily Tip</h2>
+          <p>Dizayn va kod bo'yicha foydali maslahat — tugmani bosib yangisini oling.</p>
+        </div>
+        <div class="tip-box">
+          <span class="icon">💡</span>
+          <div>
+            <p id="tipText">Yuklanmoqda...</p>
+            <small>Har safar tasodifiy maslahat tanlanadi</small><br>
+            <button class="btn btn-ghost btn-sm" id="newTipBtn" style="margin-top:12px;">Yangi maslahat</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <h2>Have a project in mind?</h2>
+          <p>G'oyangizni aytib bering — uni zamonaviy dizayn va toza kod bilan royoqga aylantiraman.</p>
+          <a href="contact.html" class="btn btn-white">Bog'lanish</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo"><span class="logo-mark">N</span>NovaStudio</a>
+        <p class="footer-about">
+          UI/UX dizayn va front-end development studiyasi.
+          Biz oson, tez va chiroyli raqamli mahsulotlar yasaymiz.
+        </p>
+        <div class="socials">
+          <a href="#" aria-label="Telegram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-contact" style="list-style:none;">
+          <li>✉️ hello@novastudio.uz</li>
+          <li>📞 +998 90 123 45 67</li>
+          <li>📍 Toshkent, O'zbekiston</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        © <span class="js-year">2025</span> NovaStudio. Barcha huquqlar himoyalangan.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Avval ma'lumotlar, keyin mantiq (8.3 dars) -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
