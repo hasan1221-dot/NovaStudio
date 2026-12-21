@@ -1,0 +1,12 @@
+[
+  { "text": "Dizaynni oddiy tuting: har bir ekranda faqat bitta asosiy harakat bo'lsin — foydalanuvchi nima qilish kerakligini darhol tushunadi." },
+  { "text": "Ranglarni 60-30-10 qoidasi bilan taqsimlang: 60% asosiy fon, 30% ikkinchi rang, 10% urg'u rangi." },
+  { "text": "Matn kontrasti WCAG standarti bo'yicha kamida 4.5:1 bo'lishi kerak — aks holda mayda shriftlarni o'qish qiyinlashadi." },
+  { "text": "Bo'sh joy (whitespace) dizayn xatosi emas — u elementlarni 'nafas oldiradi' va vizual ierarxiyani kuchaytiradi." },
+  { "text": "Tugma bosilgandan keyin interfeys har doim javob berishi kerak: hover effekti, animatsiya yoki xabar ko'rsatiladi." },
+  { "text": "Mobil versiyani birinchi loyihalang (mobile-first), keyin media queries bilan katta ekranlarga moslashtiring." },
+  { "text": "Foydalanuvchi kiritgan ma'lumotni innerHTML bilan chiqarmang — textContent yoki esc() ishlating, aks holda XSS hujumi mumkin." },
+  { "text": "Har bir rasmga alt matn yozing: bu accessibility uchun zarur va qidiruv tizimlari (SEO) ham buni yaxshi ko'radi." },
+  { "text": "Formani JS bilan tekshiring (validatsiya), lekin serverda ham qayta tekshirishni unutmang — xavfsizlik ikki qatlam bo'lishi kerak." },
+  { "text": "8pt tizimidan foydalaning: barcha masofalar 8, 16, 24, 32px ko'rinishida bo'lsa, layout tartibli chiqadi." }
+]
